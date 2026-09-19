@@ -10,7 +10,7 @@
 
 -----
 
-- 🌱 I’m currently learning: LLM, RAG
+- 🌱 I’m currently learning: GenAI
 
 ## 🛠 My skills include
 
