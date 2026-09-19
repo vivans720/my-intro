@@ -2,11 +2,6 @@
   <img src="https://raw.githubusercontent.com/vivans720/vivans720/main/github-header-banner.png" alt="Header" />
 </div>
 
-<div align="center">
-  <img src="https://cdn.discordapp.com/emojis/619643456310083656.gif?size=160&quality=lossless" align="center" height="25px" width="25px"/>
-  <img src="https://cdn.discordapp.com/emojis/619643456310083656.gif?size=160&quality=lossless" align="center" height="25px" width="25px"/>
-</div>
-
 -----
 
 - 🌱 I’m currently learning: GenAI
