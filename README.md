@@ -4,7 +4,6 @@
 
 <div align="center">
   <img src="https://cdn.discordapp.com/emojis/619643456310083656.gif?size=160&quality=lossless" align="center" height="25px" width="25px"/>
-  <a href="https://portfolio-website-beta-lac-89.vercel.app" target="_blank" align="center">My Portfolio</a>
   <img src="https://cdn.discordapp.com/emojis/619643456310083656.gif?size=160&quality=lossless" align="center" height="25px" width="25px"/>
 </div>
 
